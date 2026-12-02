@@ -1,6 +1,7 @@
 package Strings;
 
 public class NumberOfVowels {
+    
     public static void main(String[] args) {
         String s = "ghbjuihuihyugyhfvtgyujhjb";
         int count = 0;
