@@ -5,7 +5,7 @@ package Arrays;
 public class secondlargest {
     public static void main(String[] args) {
 
-        int[] arr = {15, 45, 25, 770, 505};
+        int[] arr = {15, 455, 25, 770, 505};
 
         int largest = Integer.MIN_VALUE;
         int second = Integer.MIN_VALUE;
