@@ -3,7 +3,8 @@ package Arrays;
 public class smallestnumber {
     public static void main(String[] args) {
 
-        int[] arr = {25, 4, 75, 9,4,2};
+        int[] arr = {25, 4, 755, 9,4,2};
+
         int smallest = arr[0];
 
         for(int i = 1; i<arr.length; i++) {
