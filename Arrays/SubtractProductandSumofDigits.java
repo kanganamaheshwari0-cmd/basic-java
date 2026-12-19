@@ -9,6 +9,7 @@ public class SubtractProductandSumofDigits {
         int product = 1;
 
         while(n > 0) {
+            
             int d = n % 10;
             sum += d;
             product *= d;
