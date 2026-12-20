@@ -1,6 +1,7 @@
 package Strings;
 
 public class BuiltInMethods {
+  
      public static void main(String[] args) {
         // String s = "bhavika maski";
         // System.out.println(s.lastIndexOf('s'));
