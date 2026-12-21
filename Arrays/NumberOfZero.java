@@ -1,7 +1,6 @@
 package Arrays;
 
 public class NumberOfZero {
-
      public static void main(String[] args) {
 
         int num = 14, count = 0;
