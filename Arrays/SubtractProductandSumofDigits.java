@@ -4,7 +4,7 @@ public class SubtractProductandSumofDigits {
 
     public static void main(String[] args) {
 
-        int n = 234;
+        int n = 2344;
         int sum = 0;
         int product = 1;
 
