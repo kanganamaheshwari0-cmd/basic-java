@@ -14,7 +14,7 @@ public class NumberOfZero {
             count++;
         }
 
-        System.out.print(count);
+        System.out.println(count);
     }
     
 }
