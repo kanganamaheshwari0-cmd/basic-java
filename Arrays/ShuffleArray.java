@@ -21,5 +21,6 @@ public class ShuffleArray {
             System.out.print(ans[i] + " ");
         }
     }
+    
 }
 
