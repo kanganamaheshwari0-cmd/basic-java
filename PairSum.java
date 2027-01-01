@@ -4,7 +4,7 @@ public class PairSum {
     public static void main(String[] args) {
 
         int[] arr = {2, 7, 11, 15};
-        int target = 9;
+        int target = 13;
 
         int left = 0;
         int right = arr.length - 1;
