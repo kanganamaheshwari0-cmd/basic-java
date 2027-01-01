@@ -31,6 +31,7 @@ public class ImageOverlap {
                         int c = j + col;
 
                         if (r >= 0 && r < n &&
+                            
                             c >= 0 && c < n) {
 
                             if (img1[i][j] == 1 &&
