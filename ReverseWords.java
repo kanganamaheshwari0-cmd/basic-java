@@ -2,7 +2,7 @@
 public class ReverseWords {
     public static void main(String[] args) {
 
-        String s = "the sky is blue";
+        String s = "kangana is name my";
 
         String[] words = s.trim().split("\\s+");//string lo alag alag words me divide krke array me strre krna 
 
