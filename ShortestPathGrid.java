@@ -6,6 +6,7 @@ public class ShortestPathGrid {
     public static int shortestPath(int[][] grid, int k) {
 
         int m = grid.length;
+        
         int n = grid[0].length;
 
         int[][] directions = {//4 direction me move kr sakte hai
