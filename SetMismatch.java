@@ -4,7 +4,7 @@ import java.util.Arrays;
 public class SetMismatch {
     public static void main(String[] args) {
 
-        int[] nums = {1, 2, 2, 4};
+        int[] nums = {1, 2, 2, 4,5,6};
 
         int n = nums.length;
 
